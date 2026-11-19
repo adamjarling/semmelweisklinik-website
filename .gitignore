@@ -33,3 +33,6 @@ legacy/
 
 # Conductor
 conductor/
+
+# my updating workflow folder
+_inbox/
