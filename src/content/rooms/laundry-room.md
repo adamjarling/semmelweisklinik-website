@@ -37,21 +37,6 @@ images:
     caption:
       en: 'Entrance room — Bar/kitchen, opening to main room'
       de: 'Eingangsraum — Bar/Küche, Öffnung zum Hauptraum'
-  - src: '../../assets/images/rooms/waschküche/360-waschküche-01.jpg'
-    sphere: true
-    caption:
-      en: '360 degree view — Set up for an event, view 1'
-      de: '360-Grad-Ansicht — Bespielt, Ansicht 1'
-  - src: '../../assets/images/rooms/waschküche/360-waschküche-02.jpg'
-    sphere: true
-    caption:
-      en: '360 degree view — Set up for an event, view 2'
-      de: '360-Grad-Ansicht — Bespielt, Ansicht 2'
-  - src: '../../assets/images/rooms/waschküche/360-waschküche-03.jpg'
-    sphere: true
-    caption:
-      en: '360 degree view — Set up for an event, view 3'
-      de: '360-Grad-Ansicht — Bespielt, Ansicht 3'
   - src: '../../assets/images/rooms/waschküche/360-waschküche-leer.jpg'
     sphere: true
     caption:
