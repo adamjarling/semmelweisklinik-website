@@ -12,6 +12,9 @@ import start6 from '../../assets/images/start/start-6.jpg';
 import groupFoto from '../../assets/images/start/group-foto.jpg';
 import inMedioStill from '../../assets/images/start/in-medio-still.jpg';
 import resetNetwork from '../../assets/images/start/reset-network.jpg';
+import winterPoster from '../../assets/images/start/wintervaganza/wintervaganza-2026-poster.jpg';
+import winterMarket from '../../assets/images/start/wintervaganza/wintervaganza-2025-market.jpg';
+import winterStall from '../../assets/images/start/wintervaganza/wintervaganza-2025-stall.jpg';
 
 import { getLangFromUrl, getLocalePaths, useTranslations } from '../../i18n/utils';
 
@@ -28,6 +31,46 @@ const t = useTranslations(lang);
   <div style="display: flex; flex-direction: column; align-items: center;">
     <!-- Hero Slideshow -->
     <HeroSlideshow />
+
+    <!-- Wintervaganza Art Market (December event promo) -->
+    <section class="container winter-market">
+      <div class="mixed-section winter-intro">
+        <Image
+          src={winterPoster}
+          alt={t('home.winter_poster_alt')}
+          class="winter-poster"
+          widths={[400, 600, 800]}
+          sizes="(max-width: 800px) 90vw, (max-width: 1200px) 60vw, 35vw"
+        />
+        <div>
+          <h2 class="text-32">{t('home.winter_title')}</h2>
+          <p class="mt-20">{t('home.winter_p1')}</p>
+          <p class="mt-20">{t('home.winter_p2')}</p>
+          <p class="mt-20">{t('home.winter_p3')}</p>
+          {t('home.winter_p4') && <p class="mt-20">{t('home.winter_p4')}</p>}
+        </div>
+      </div>
+      <div class="winter-photos">
+        <figure>
+          <Image
+            src={winterMarket}
+            alt={t('home.winter_photo_market_alt')}
+            widths={[400, 600, 800]}
+            sizes="(max-width: 800px) 90vw, 35vw"
+          />
+          <figcaption class="text-12 mt-10">{t('home.winter_photo_caption')}</figcaption>
+        </figure>
+        <figure>
+          <Image
+            src={winterStall}
+            alt={t('home.winter_photo_stall_alt')}
+            widths={[400, 600, 800]}
+            sizes="(max-width: 800px) 90vw, 35vw"
+          />
+          <figcaption class="text-12 mt-10">{t('home.winter_photo_caption')}</figcaption>
+        </figure>
+      </div>
+    </section>
 
     <!-- Section 1 -->
     <div class="container">
@@ -141,3 +184,39 @@ const t = useTranslations(lang);
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  .winter-market {
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+  .winter-photos figcaption {
+    font-family: 'Lexend Light', sans-serif;
+    letter-spacing: 0.5px;
+  }
+  .winter-poster {
+    width: 100%;
+    height: auto;
+  }
+  .winter-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 50px;
+  }
+  .winter-photos figure {
+    margin: 0;
+  }
+  .winter-photos img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+  @media (max-width: 1200px) {
+    .winter-photos {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  }
+</style>

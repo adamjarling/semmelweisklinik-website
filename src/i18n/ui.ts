@@ -25,6 +25,19 @@ export const ui = {
       stats_studios: 'STUDIOS',
       stats_artists: 'ARTISTS / CULTURAL OPERATORS',
       stats_spaces: 'OPEN EVENT SPACES / WORKSHOPS / MEETING ZONES',
+      winter_title: 'Wintervaganza Art Market',
+      winter_p1: 'Our annual winter art market is back on December 12 & 13, 2026.',
+      winter_p2: 'Look forward to handmade artwork, unique gift ideas, punch, and good food.',
+      winter_p3:
+        'In addition to the art market, there will also be an artistic program featuring short performances, music, and readings, as well as a great kids’ program from the Kritzelkollektiv.',
+      winter_p4: 'Come by, bring your friends, and spend two cozy winter days with us!',
+      winter_poster_alt:
+        'Poster for the Wintervaganza Art Market 2026: December 12, 1–7 pm, and December 13, 12–6 pm, at Semmelweisklinik, Hockegasse 37, House 4, 1180 Vienna',
+      winter_photo_market_alt:
+        'Crowded market hall at Wintervaganza 2025 with stalls around a large snowman figure',
+      winter_photo_stall_alt:
+        'Visitors browsing a stall of prints and ceramics at Wintervaganza 2025',
+      winter_photo_caption: 'Wintervaganza 2025 — Photo: Elisabeth Blum',
       video_description: 'A documentary by Olya Martsenyuk about the Semmelweisklinik',
       social_newsletter: 'Newsletter',
       social_telegram: 'Telegram',
@@ -178,6 +191,23 @@ export const ui = {
       stats_studios: 'ATELIERS',
       stats_artists: 'KÜNSTLER:INNEN / KULTURAKTEUR:INNEN',
       stats_spaces: 'OFFENE VERANSTALTUNGSRÄUME / WERKSTÄTTEN / BEGEGNUNGSZONEN',
+      winter_title: 'Wintervaganza Kunstmarkt',
+      winter_p1: 'Am 12. & 13. Dezember 2026 ist wieder unser jährlicher Winter-Kunstmarkt.',
+      winter_p2:
+        'Freut euch auf handgemachte Kunstwerke, besondere Geschenkideen, Punsch und gutes Essen.',
+      // Wording supplied verbatim by the Komm-Kreis — do not "correct" it ("soweit" is theirs).
+      winter_p3:
+        'Neben dem Kunstmarkt gibt es auch ein künstlerisches Programm mit kurzen Performances, Musik und Lesungen, soweit ein tolles Kinderprogramm vom Kritzelkollektiv.',
+      // Intentionally empty: the German copy has no closing line. The key must exist
+      // for the parity test; the page skips the paragraph when the string is empty.
+      winter_p4: '',
+      winter_poster_alt:
+        'Plakat zum Wintervaganza Kunstmarkt 2026: 12.12. 13–19 Uhr und 13.12. 12–18 Uhr in der Semmelweisklinik, Hockegasse 37, Haus 4, 1180 Wien',
+      winter_photo_market_alt:
+        'Gut besuchte Markthalle bei der Wintervaganza 2025 mit Ständen rund um eine große Schneemann-Figur',
+      winter_photo_stall_alt:
+        'Besucher:innen an einem Stand mit Drucken und Keramik bei der Wintervaganza 2025',
+      winter_photo_caption: 'Wintervaganza 2025 — Foto: Elisabeth Blum',
       video_description: 'Eine Dokumentation von Olya Martsenyuk über die Semmelweisklinik',
       social_newsletter: 'Newsletter',
       social_telegram: 'Telegram',

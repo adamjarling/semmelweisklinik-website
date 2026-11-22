@@ -37,15 +37,5 @@ images:
     caption:
       en: 'Entrance room — Bar/kitchen, opening to main room'
       de: 'Eingangsraum — Bar/Küche, Öffnung zum Hauptraum'
-  - src: '../../assets/images/rooms/waschküche/360-waschküche-leer.jpg'
-    sphere: true
-    caption:
-      en: '360 degree view — Empty room'
-      de: '360-Grad-Ansicht — Leerer Raum'
-  - src: '../../assets/images/rooms/waschküche/360-waschküche-vorraum.jpg'
-    sphere: true
-    caption:
-      en: '360 degree view — Anteroom'
-      de: '360-Grad-Ansicht — Vorraum'
 sortOrder: 3
 ---
