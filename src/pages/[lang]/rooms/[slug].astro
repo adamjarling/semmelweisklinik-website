@@ -2,6 +2,8 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ImageViewer from '../../../components/ImageViewer.astro';
 import ObfuscatedEmail from '../../../components/ObfuscatedEmail.astro';
+import JanuaryOffer from '../../../components/JanuaryOffer.astro';
+import { hasJanuaryOffer } from '../../../config/january-offer';
 import { Image, getImage } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { getLangFromUrl, getLocalePaths, useTranslations } from '../../../i18n/utils';
@@ -60,6 +62,14 @@ const ogImage = images?.[0]?.src.src;
     <div class="content container-wide">
       <h1 class="hero-title">{displayName}</h1>
       {displayDescription && <p class="mt-20">{displayDescription}</p>}
+
+      {
+        hasJanuaryOffer(room.id) && (
+          <div class="offer-callout mt-30">
+            <JanuaryOffer />
+          </div>
+        )
+      }
 
       <div class="grid-2col mt-50">
         <div class="grid-2col-item room-specs">

@@ -4,6 +4,8 @@ import RoomCard from '../../../components/RoomCard.astro';
 import { getCollection } from 'astro:content';
 import { getLangFromUrl, getLocalePaths, useTranslations } from '../../../i18n/utils';
 import ObfuscatedEmail from '../../../components/ObfuscatedEmail.astro';
+import JanuaryOffer from '../../../components/JanuaryOffer.astro';
+import { JANUARY_OFFER_ENABLED, hasJanuaryOffer } from '../../../config/january-offer';
 
 // Builds this page once per locale: /en/... and /de/...
 export function getStaticPaths() {
@@ -26,6 +28,14 @@ const sortedRooms = rooms.sort((a, b) => {
     <div class="content container-wide">
       <h1 class="hero-title">{t('rooms.title')}</h1>
 
+      {
+        JANUARY_OFFER_ENABLED && (
+          <div class="offer-callout mt-50">
+            <JanuaryOffer />
+          </div>
+        )
+      }
+
       <div class="grid-2col mt-50">
         {
           sortedRooms.map((room) => (
@@ -34,6 +44,7 @@ const sortedRooms = rooms.sort((a, b) => {
               tagline={room.data.tagline}
               slug={room.id}
               image={room.data.images![0].src}
+              badge={hasJanuaryOffer(room.id) ? t('offer.badge') : undefined}
             />
           ))
         }
@@ -58,8 +69,22 @@ const sortedRooms = rooms.sort((a, b) => {
           <p>{t('rooms.pricing_rooms_intro')}</p><br />
           <p><b>Hybridraum</b><br />{t('rooms.pricing_hybridraum_rates')}</p><br />
           <p><b>Bewegungsraum</b><br />{t('rooms.pricing_bewegungsraum_rates')}</p><br />
-          <p><b>Küche</b><br />{t('rooms.pricing_kueche_rates')}</p><br />
-          <p><b>Waschküche</b><br />{t('rooms.pricing_waschkueche_rates')}</p><br />
+          <p>
+            <b>Küche</b><br />{t('rooms.pricing_kueche_rates')}{' '}
+            {
+              hasJanuaryOffer('kitchen') && (
+                <span class="offer-badge price-badge">{t('offer.badge')}</span>
+              )
+            }
+          </p><br />
+          <p>
+            <b>Waschküche</b><br />{t('rooms.pricing_waschkueche_rates')}{' '}
+            {
+              hasJanuaryOffer('laundry-room') && (
+                <span class="offer-badge price-badge">{t('offer.badge')}</span>
+              )
+            }
+          </p><br />
           <p><b>Dachgeschoss</b><br />{t('rooms.pricing_attic_rates')}</p><br />
           <p>{t('rooms.pricing_longer_use')}</p>
         </div>
@@ -98,3 +123,10 @@ const sortedRooms = rooms.sort((a, b) => {
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  /* Own line under the rate, shrunk to the width of its text. */
+  .price-badge {
+    display: table;
+  }
+</style>

@@ -150,6 +150,23 @@ ul {
   margin: 50px 0;
 }
 
+/* --- OFFER HIGHLIGHT --- */
+.offer-callout {
+  box-sizing: border-box;
+  max-width: 800px;
+  padding: 30px;
+  border: 2px solid black;
+}
+.offer-badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 10px;
+  background-color: black;
+  color: white;
+  font-family: 'Lexend Regular', sans-serif;
+  font-size: 14px;
+}
+
 /* --- TEXT UTILITIES --- */
 .text-32 {
   font-size: 32px;
@@ -545,7 +562,7 @@ a:hover {
   display: flex;
   justify-content: center;
   margin-top: 160px;
-  gap: 100px;
+  gap: clamp(24px, 2.5vw, 64px);
 }
 .link-svg {
   width: 80px;
@@ -851,6 +868,13 @@ a:hover {
     height: auto;
     width: 100%;
     margin-top: 80px;
+  }
+  /* --- OFFER HIGHLIGHT --- */
+  .offer-callout {
+    padding: 20px;
+  }
+  .offer-callout h2 {
+    font-size: 26px;
   }
   /* --- PROGRAM --- */
   .picture-next-to-text {

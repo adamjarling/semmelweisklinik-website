@@ -1,0 +1,47 @@
+---
+// YouTubeCallout.astro
+// Small homepage promo for the YouTube channel. A plain link rather than an
+// embedded player, which would load Google scripts and cookies on every visit.
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<section class="container youtube-callout">
+  <h2 class="text-26">{t('home.youtube_title')}</h2>
+  <p>{t('home.youtube_text')}</p>
+  <a
+    class="calendar-button"
+    href="https://www.youtube.com/@semmelweisklinik"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {/* Decorative: the link text already says where this goes. */}
+    <img src="/svg/youtube.svg" alt="" />
+    <span>{t('home.youtube_cta')}</span>
+  </a>
+</section>
+
+<style>
+  .youtube-callout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 80px;
+    text-align: center;
+  }
+  img {
+    width: 40px;
+  }
+  span {
+    font-family: 'Lexend Light', sans-serif;
+    font-size: 18px;
+  }
+  @media (max-width: 1200px) {
+    .youtube-callout {
+      margin-top: 50px;
+    }
+  }
+</style>

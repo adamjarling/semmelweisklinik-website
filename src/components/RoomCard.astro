@@ -10,9 +10,11 @@ interface Props {
   // Room images go through `image()` in the collection schema, so this is an
   // ImageMetadata object from Sharp — not a URL string.
   image: ImageMetadata;
+  // Short highlight shown under the image, e.g. a time-limited discount.
+  badge?: string;
 }
 
-const { name, tagline, slug, image } = Astro.props;
+const { name, tagline, slug, image, badge } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
@@ -31,6 +33,13 @@ const displayTagline = tagline?.[lang] ?? tagline?.de ?? '';
       sizes="(max-width: 800px) 90vw, 45vw"
     />
   </a>
+  {
+    badge && (
+      <p>
+        <span class="offer-badge">{badge}</span>
+      </p>
+    )
+  }
   <p class="only-desktop text-32">{displayName}</p>
   <p class="only-mobile text-28">{displayName}</p>
   {

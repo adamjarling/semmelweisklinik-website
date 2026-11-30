@@ -48,6 +48,8 @@ describe('ui translations', () => {
       expect(ui.en.footer.follow_us).toBeTypeOf('string');
       expect(ui.en.footer).toHaveProperty('instagram');
       expect(ui.en.footer.instagram).toBeTypeOf('string');
+      expect(ui.en.footer).toHaveProperty('youtube');
+      expect(ui.en.footer.youtube).toBeTypeOf('string');
       expect(ui.en.footer).toHaveProperty('facebook');
       expect(ui.en.footer.facebook).toBeTypeOf('string');
       expect(ui.en.footer).toHaveProperty('telegram');
@@ -124,6 +126,8 @@ describe('ui translations', () => {
       expect(ui.de.footer.follow_us).toBeTypeOf('string');
       expect(ui.de.footer).toHaveProperty('instagram');
       expect(ui.de.footer.instagram).toBeTypeOf('string');
+      expect(ui.de.footer).toHaveProperty('youtube');
+      expect(ui.de.footer.youtube).toBeTypeOf('string');
       expect(ui.de.footer).toHaveProperty('facebook');
       expect(ui.de.footer.facebook).toBeTypeOf('string');
       expect(ui.de.footer).toHaveProperty('telegram');

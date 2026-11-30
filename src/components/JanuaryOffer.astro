@@ -1,0 +1,16 @@
+---
+// The January offer text, shared by the homepage and the room pages so the
+// wording cannot drift between them. Callers check JANUARY_OFFER_ENABLED.
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+import ObfuscatedEmail from './ObfuscatedEmail.astro';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<h2 class="text-32">{t('offer.title')}</h2>
+<p class="mt-20">{t('offer.text')}</p>
+<p class="mt-20">
+  {t('offer.contact')}<br />
+  <ObfuscatedEmail address="programm@semmelweisklinik.at" />
+</p>
