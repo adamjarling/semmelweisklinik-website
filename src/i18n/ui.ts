@@ -33,8 +33,14 @@ export const ui = {
       winter_p4: 'Come by, bring your friends, and spend two cozy winter days with us!',
       winter_poster_alt:
         'Poster for the Wintervaganza Art Market 2026: December 12, 1–7 pm, and December 13, 12–6 pm, at Semmelweisklinik, Hockegasse 37, House 4, 1180 Vienna',
-      winter_photo_market_alt:
-        'Crowded market hall at Wintervaganza 2025 with stalls around a large snowman figure',
+      wozu_title: 'Why does a society need art?',
+      wozu_p1:
+        'The exhibition “Why Art?” focuses on this question and explores the social value of art beyond its function as a cultural product. Using the Semmelweisklinik as an example, it illustrates how such processes can take shape in practice.',
+      wozu_p2:
+        'The exhibition is designed as a multimedia presentation and will be open on December 12 and 13, concurrently with the Winter Art Market: Saturday from 2:00 p.m. to 8:00 p.m. and Sunday from 12:00 p.m. to 6:00 p.m.',
+      wozu_photo_alt:
+        'Large orange cut-out letters on a white wall spelling “Wozu Kunst?”, with sunlight falling across them',
+      wozu_photo_caption: 'Photo: Pia Wolkenstein',
       winter_photo_stall_alt:
         'Visitors browsing a stall of prints and ceramics at Wintervaganza 2025',
       winter_photo_caption: 'Wintervaganza 2025 — Photo: Elisabeth Blum',
@@ -216,8 +222,15 @@ export const ui = {
       winter_p4: '',
       winter_poster_alt:
         'Plakat zum Wintervaganza Kunstmarkt 2026: 12.12. 13–19 Uhr und 13.12. 12–18 Uhr in der Semmelweisklinik, Hockegasse 37, Haus 4, 1180 Wien',
-      winter_photo_market_alt:
-        'Gut besuchte Markthalle bei der Wintervaganza 2025 mit Ständen rund um eine große Schneemann-Figur',
+      wozu_title: 'Wozu braucht eine Gesellschaft Kunst?',
+      // Wording supplied verbatim by the Komm-Kreis — do not "correct" it ("konzipiert und 12. Und 13." is theirs).
+      wozu_p1:
+        'Die Ausstellung “Wozu Kunst?” stellt diese Frage in den Mittelpunkt und untersucht den gesellschaftlichen Mehrwert von Kunst jenseits ihrer Funktion als kulturelles Produkt. Am Beispiel der Semmelweisklinik wird sichtbar, wie solche Prozesse konkret entstehen können.',
+      wozu_p2:
+        'Die Ausstellung ist als multimediale Dokumentation konzipiert und 12. Und 13. Dezember parallel zum Winterkunstmarkt geöffnet: SA 14-20 Uhr und SO 12-18 Uhr',
+      wozu_photo_alt:
+        'Große orangefarbene Buchstaben an einer weißen Wand, die „Wozu Kunst?“ bilden, von Sonnenlicht durchzogen',
+      wozu_photo_caption: 'Foto: Pia Wolkenstein',
       winter_photo_stall_alt:
         'Besucher:innen an einem Stand mit Drucken und Keramik bei der Wintervaganza 2025',
       winter_photo_caption: 'Wintervaganza 2025 — Foto: Elisabeth Blum',
