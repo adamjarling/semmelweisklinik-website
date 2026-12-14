@@ -47,6 +47,27 @@ const residencyFlyers = [
     <!-- Hero Slideshow -->
     <HeroSlideshow />
 
+    <!-- Headline and intro -->
+    <div class="container">
+      <h1 class="hero-title" style="max-width: 1000px;">
+        {t('home.hero_title')}
+      </h1>
+      <div class="mixed-section">
+        <p style="grid-column: 2; grid-row: 1;">
+          {t('home.intro_p1')}
+        </p>
+        <Image
+          src={start1}
+          alt="Semmelweisklinik interior"
+          style="width: 100%; object-fit: cover; grid-column: 1; grid-row: 1;"
+          widths={[400, 600, 800]}
+          sizes="(max-width: 800px) 90vw, 50vw"
+        />
+      </div>
+
+      <InfoSection />
+    </div>
+
     <!-- Artist residency open call (applications close 30 January 2027) -->
     <section class="residency">
       <div class="residency-flyers">
@@ -102,27 +123,6 @@ const residencyFlyers = [
         </section>
       )
     }
-
-    <!-- Section 1 -->
-    <div class="container">
-      <h1 class="hero-title" style="max-width: 1000px;">
-        {t('home.hero_title')}
-      </h1>
-      <div class="mixed-section">
-        <p style="grid-column: 2; grid-row: 1;">
-          {t('home.intro_p1')}
-        </p>
-        <Image
-          src={start1}
-          alt="Semmelweisklinik interior"
-          style="width: 100%; object-fit: cover; grid-column: 1; grid-row: 1;"
-          widths={[400, 600, 800]}
-          sizes="(max-width: 800px) 90vw, 50vw"
-        />
-      </div>
-
-      <InfoSection />
-    </div>
 
     <!-- Image Carousel -->
     <ImageCarousel />
@@ -222,6 +222,7 @@ const residencyFlyers = [
 <style>
   .residency {
     width: 100%;
+    margin-top: 80px;
     margin-bottom: 80px;
   }
   .residency-content {
@@ -259,6 +260,7 @@ const residencyFlyers = [
   }
   @media (max-width: 1200px) {
     .residency {
+      margin-top: 50px;
       margin-bottom: 50px;
     }
     .residency-content {
