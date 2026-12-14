@@ -15,6 +15,10 @@ import start6 from '../../assets/images/start/start-6.jpg';
 import groupFoto from '../../assets/images/start/group-foto.jpg';
 import inMedioStill from '../../assets/images/start/in-medio-still.jpg';
 import resetNetwork from '../../assets/images/start/reset-network.jpg';
+import residencyCall from '../../assets/images/start/residency-2027/residency-2027-open-call.jpg';
+import residencyApply from '../../assets/images/start/residency-2027/residency-2027-how-to-apply.jpg';
+import residencyOffer from '../../assets/images/start/residency-2027/residency-2027-what-we-offer.jpg';
+import residencyRoom from '../../assets/images/start/residency-2027/residency-2027-room.jpg';
 import januaryOfferImage from '../../assets/images/start/january-offer/january-offer-2027.png';
 
 import { getLangFromUrl, getLocalePaths, useTranslations } from '../../i18n/utils';
@@ -26,12 +30,56 @@ export function getStaticPaths() {
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+
+const residencyFormUrl =
+  'https://docs.google.com/forms/d/e/1FAIpQLSf4buG9Yg9uPLm2Qvk-srorLGr1FxrneFtlRPM9ZgMndlwhsA/viewform';
+
+// The flyers are in English in both locales; the alt text carries their content.
+const residencyFlyers = [
+  { src: residencyCall, alt: t('residency.call_alt') },
+  { src: residencyApply, alt: t('residency.apply_alt') },
+  { src: residencyOffer, alt: t('residency.offer_alt') },
+];
 ---
 
 <BaseLayout>
   <div style="display: flex; flex-direction: column; align-items: center;">
     <!-- Hero Slideshow -->
     <HeroSlideshow />
+
+    <!-- Artist residency open call (applications close 30 January 2027) -->
+    <section class="residency">
+      <div class="residency-flyers">
+        {
+          residencyFlyers.map((flyer) => (
+            <Image
+              src={flyer.src}
+              alt={flyer.alt}
+              widths={[400, 600, 800, 1200]}
+              sizes="(max-width: 800px) 90vw, 33vw"
+            />
+          ))
+        }
+      </div>
+      <div class="container residency-content">
+        <Image
+          src={residencyRoom}
+          alt={t('residency.room_alt')}
+          class="residency-room"
+          widths={[400, 800, 1200, 1600]}
+          sizes="(max-width: 800px) 90vw, (max-width: 1200px) 70vw, 35vw"
+        />
+        <div>
+          <h2 class="text-32">{t('residency.title')}</h2>
+          <p class="mt-20">
+            <a href={residencyFormUrl} target="_blank" rel="noopener noreferrer">
+              {t('residency.cta')}
+            </a>
+          </p>
+          <p class="mt-20">{t('residency.text')}</p>
+        </div>
+      </div>
+    </section>
 
     <!-- January room offer — toggled in src/config/january-offer.ts -->
     {
@@ -172,6 +220,30 @@ const t = useTranslations(lang);
 </BaseLayout>
 
 <style>
+  .residency {
+    width: 100%;
+    margin-bottom: 80px;
+  }
+  .residency-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    margin: 50px auto 0;
+  }
+  .residency-room {
+    width: 100%;
+    height: auto;
+  }
+  .residency-flyers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .residency-flyers img {
+    width: 100%;
+    height: auto;
+  }
   .january-offer {
     border-top: 2px solid black;
     padding-top: 80px;
@@ -186,8 +258,23 @@ const t = useTranslations(lang);
     height: auto;
   }
   @media (max-width: 1200px) {
+    .residency {
+      margin-bottom: 50px;
+    }
+    .residency-content {
+      grid-template-columns: 1fr;
+      gap: 30px;
+      margin-top: 30px;
+    }
     .january-offer {
       padding-top: 50px;
+    }
+  }
+  @media (max-width: 800px) {
+    .residency-flyers {
+      grid-template-columns: 1fr;
+      width: 90vw;
+      margin-inline: auto;
     }
   }
 </style>

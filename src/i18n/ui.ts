@@ -39,6 +39,18 @@ export const ui = {
       social_patreon: 'Patreon',
       partners_title: 'OUR PARTNERS',
     },
+    residency: {
+      title: 'Open Call: Artist Residency 2027',
+      text: 'In Translation – Artistic Methods is a two to four week artist residency at the Semmelweisklinik in Vienna, open to artists of all disciplines. Apply by 30 January 2027.',
+      cta: 'Apply now',
+      room_alt:
+        'The residency studio: an empty room with a beamed ceiling, whitewashed walls, small high windows, a cast-iron radiator and an old platform scale',
+      call_alt: 'Flyer: Open Call Artist Residency, “In Translation”, Semmelweisklinik',
+      offer_alt:
+        'Flyer listing what the residency offers: studio space in a former water reservoir; wood, metal and textile workshops; technical equipment and second-hand materials; movement room and communal kitchens; a community of 120 artists; artistic exchange and open studios; a final public presentation of one evening to one week. Accommodation and artist fees are not provided.',
+      apply_alt:
+        'Flyer on how to apply: submit a portfolio, a project proposal (max. 1 page), a CV and your preferred residency period and duration (2–4 weeks) through the online form. Application deadline 30 January 2027.',
+    },
     offer: {
       title: 'January Special: 50% off',
       text: 'Are you planning an event and still looking for a venue? There’s a great deal available at the Semmelweisklinik this January: Our “Küche” and “Waschküche” event spaces are 50% off.',
@@ -204,6 +216,19 @@ export const ui = {
       social_events: 'Events',
       social_patreon: 'Patreon',
       partners_title: 'UNSERE KOOPERATIONS\u00ADPARTNER:INNEN',
+    },
+    residency: {
+      title: 'Open Call: Künstler:innen-Residency 2027',
+      text: 'In Translation – Artistic Methods ist eine zwei- bis vierwöchige Künstler:innen-Residency in der Semmelweisklinik in Wien, offen für alle Disziplinen. Bewerbungsschluss: 30. Januar 2027.',
+      cta: 'Jetzt bewerben',
+      room_alt:
+        'Das Residency-Atelier: ein leerer Raum mit Balkendecke, weiß gekalkten Wänden, kleinen hoch liegenden Fenstern, einem gusseisernen Heizkörper und einer alten Plattformwaage',
+      call_alt:
+        'Flyer mit englischer Aufschrift: Open Call Artist Residency, „In Translation“, Semmelweisklinik',
+      offer_alt:
+        'Englischsprachiger Flyer zum Angebot der Residency: Atelier in einem ehemaligen Wasserspeicher; Holz-, Metall- und Textilwerkstätten; technische Ausstattung und Second-Hand-Materialien; Bewegungsraum und Gemeinschaftsküchen; eine Community von 120 Künstler:innen; künstlerischer Austausch und offene Ateliers; öffentliche Abschlusspräsentation von einem Abend bis zu einer Woche. Unterkunft und Honorar werden nicht gestellt.',
+      apply_alt:
+        'Englischsprachiger Flyer zur Bewerbung: Portfolio, Projektvorschlag (max. 1 Seite), Lebenslauf sowie bevorzugten Zeitraum und Dauer (2–4 Wochen) über das Online-Formular einreichen. Bewerbungsschluss: 30. Januar 2027.',
     },
     // Body copy supplied verbatim by the client.
     offer: {
