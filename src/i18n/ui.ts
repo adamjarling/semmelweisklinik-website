@@ -25,25 +25,6 @@ export const ui = {
       stats_studios: 'STUDIOS',
       stats_artists: 'ARTISTS / CULTURAL OPERATORS',
       stats_spaces: 'OPEN EVENT SPACES / WORKSHOPS / MEETING ZONES',
-      winter_title: 'Wintervaganza Art Market',
-      winter_p1: 'Our annual winter art market is back on December 12 & 13, 2026.',
-      winter_p2: 'Look forward to handmade artwork, unique gift ideas, punch, and good food.',
-      winter_p3:
-        'In addition to the art market, there will also be an artistic program featuring short performances, music, and readings, as well as a great kids’ program from the Kritzelkollektiv.',
-      winter_p4: 'Come by, bring your friends, and spend two cozy winter days with us!',
-      winter_poster_alt:
-        'Poster for the Wintervaganza Art Market 2026: December 12, 1–7 pm, and December 13, 12–6 pm, at Semmelweisklinik, Hockegasse 37, House 4, 1180 Vienna',
-      wozu_title: 'Why does a society need art?',
-      wozu_p1:
-        'The exhibition “Why Art?” focuses on this question and explores the social value of art beyond its function as a cultural product. Using the Semmelweisklinik as an example, it illustrates how such processes can take shape in practice.',
-      wozu_p2:
-        'The exhibition is designed as a multimedia presentation and will be open on December 12 and 13, concurrently with the Winter Art Market: Saturday from 2:00 p.m. to 8:00 p.m. and Sunday from 12:00 p.m. to 6:00 p.m.',
-      wozu_photo_alt:
-        'Large orange cut-out letters on a white wall spelling “Wozu Kunst?”, with sunlight falling across them',
-      wozu_photo_caption: 'Photo: Pia Wolkenstein',
-      winter_photo_stall_alt:
-        'Visitors browsing a stall of prints and ceramics at Wintervaganza 2025',
-      winter_photo_caption: 'Wintervaganza 2025 — Photo: Elisabeth Blum',
       video_description: 'A documentary by Olya Martsenyuk about the Semmelweisklinik',
       youtube_title: 'Our YouTube Channel',
       youtube_text: 'Discover videos from the Semmelweisklinik on our new channel.',
@@ -210,30 +191,6 @@ export const ui = {
       stats_studios: 'ATELIERS',
       stats_artists: 'KÜNSTLER:INNEN / KULTURAKTEUR:INNEN',
       stats_spaces: 'OFFENE VERANSTALTUNGSRÄUME / WERKSTÄTTEN / BEGEGNUNGSZONEN',
-      winter_title: 'Wintervaganza Kunstmarkt',
-      winter_p1: 'Am 12. & 13. Dezember 2026 ist wieder unser jährlicher Winter-Kunstmarkt.',
-      winter_p2:
-        'Freut euch auf handgemachte Kunstwerke, besondere Geschenkideen, Punsch und gutes Essen.',
-      // Wording supplied verbatim by the Komm-Kreis — do not "correct" it ("soweit" is theirs).
-      winter_p3:
-        'Neben dem Kunstmarkt gibt es auch ein künstlerisches Programm mit kurzen Performances, Musik und Lesungen, soweit ein tolles Kinderprogramm vom Kritzelkollektiv.',
-      // Intentionally empty: the German copy has no closing line. The key must exist
-      // for the parity test; the page skips the paragraph when the string is empty.
-      winter_p4: '',
-      winter_poster_alt:
-        'Plakat zum Wintervaganza Kunstmarkt 2026: 12.12. 13–19 Uhr und 13.12. 12–18 Uhr in der Semmelweisklinik, Hockegasse 37, Haus 4, 1180 Wien',
-      wozu_title: 'Wozu braucht eine Gesellschaft Kunst?',
-      // Wording supplied verbatim by the Komm-Kreis — do not "correct" it ("konzipiert und 12. Und 13." is theirs).
-      wozu_p1:
-        'Die Ausstellung “Wozu Kunst?” stellt diese Frage in den Mittelpunkt und untersucht den gesellschaftlichen Mehrwert von Kunst jenseits ihrer Funktion als kulturelles Produkt. Am Beispiel der Semmelweisklinik wird sichtbar, wie solche Prozesse konkret entstehen können.',
-      wozu_p2:
-        'Die Ausstellung ist als multimediale Dokumentation konzipiert und 12. Und 13. Dezember parallel zum Winterkunstmarkt geöffnet: SA 14-20 Uhr und SO 12-18 Uhr',
-      wozu_photo_alt:
-        'Große orangefarbene Buchstaben an einer weißen Wand, die „Wozu Kunst?“ bilden, von Sonnenlicht durchzogen',
-      wozu_photo_caption: 'Foto: Pia Wolkenstein',
-      winter_photo_stall_alt:
-        'Besucher:innen an einem Stand mit Drucken und Keramik bei der Wintervaganza 2025',
-      winter_photo_caption: 'Wintervaganza 2025 — Foto: Elisabeth Blum',
       video_description: 'Eine Dokumentation von Olya Martsenyuk über die Semmelweisklinik',
       youtube_title: 'Unser YouTube-Kanal',
       youtube_text: 'Entdecke Videos aus der Semmelweisklinik auf unserem neuen Kanal.',
