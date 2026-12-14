@@ -83,13 +83,21 @@ const residencyFlyers = [
         }
       </div>
       <div class="container residency-content">
-        <Image
-          src={residencyRoom}
-          alt={t('residency.room_alt')}
-          class="residency-room"
-          widths={[400, 800, 1200, 1600]}
-          sizes="(max-width: 800px) 90vw, (max-width: 1200px) 70vw, 35vw"
-        />
+        <!-- Click to enlarge: a native popover, so no script is needed. -->
+        <button
+          type="button"
+          class="room-zoom"
+          popovertarget="room-lightbox"
+          aria-label={t('residency.room_zoom')}
+        >
+          <Image
+            src={residencyRoom}
+            alt={t('residency.room_alt')}
+            class="residency-room"
+            widths={[400, 800, 1200, 1600]}
+            sizes="(max-width: 800px) 90vw, (max-width: 1200px) 70vw, 35vw"
+          />
+        </button>
         <div>
           <h2 class="text-32">{t('residency.title')}</h2>
           <p class="mt-20">
@@ -101,6 +109,25 @@ const residencyFlyers = [
         </div>
       </div>
     </section>
+
+    <!-- Enlarged room photo; closes on click or Escape -->
+    <div id="room-lightbox" class="lightbox" popover>
+      <button
+        type="button"
+        popovertarget="room-lightbox"
+        popovertargetaction="hide"
+        aria-label={t('residency.room_close')}
+        autofocus
+      >
+        <Image
+          src={residencyRoom}
+          alt={t('residency.room_alt')}
+          widths={[1200, 1600, 2590]}
+          sizes="95vw"
+        />
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
 
     <!-- January room offer — toggled in src/config/january-offer.ts -->
     {
@@ -236,6 +263,52 @@ const residencyFlyers = [
     width: 100%;
     height: auto;
   }
+  .room-zoom,
+  .lightbox button {
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  .room-zoom {
+    cursor: zoom-in;
+  }
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: rgb(0 0 0 / 90%);
+  }
+  .lightbox button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    cursor: zoom-out;
+  }
+  .lightbox img {
+    max-width: 95vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+  }
+  .lightbox span {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    color: white;
+    font-size: 40px;
+  }
+  /* Show keyboard focus on the close mark, not around the whole screen. */
+  .lightbox button:focus-visible {
+    outline: none;
+  }
+  .lightbox button:focus-visible span {
+    outline: 2px solid white;
+  }
   .residency-flyers {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -273,6 +346,10 @@ const residencyFlyers = [
     }
   }
   @media (max-width: 800px) {
+    /* The photo is already full width here, so there is nothing to enlarge. */
+    .room-zoom {
+      pointer-events: none;
+    }
     .residency-flyers {
       grid-template-columns: 1fr;
       width: 90vw;
