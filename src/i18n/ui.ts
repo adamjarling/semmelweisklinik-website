@@ -43,10 +43,18 @@ export const ui = {
       title: 'Open Call: Artist Residency 2027',
       text: 'In Translation: Artistic Methods is a 2-4 week artist residency at the Semmelweisklinik in Vienna, open to artists of all disciplines. Apply by 30 January 2027.',
       cta: 'Apply now',
-      room_zoom: 'Enlarge the photo of the studio',
-      room_close: 'Close the enlarged photo',
-      room_alt:
-        'The residency studio: an empty room with a beamed ceiling, whitewashed walls, small high windows, a cast-iron radiator and an old platform scale',
+      photo_zoom: 'Enlarge photo',
+      photo_close: 'Close the enlarged photo',
+      photo_alts: [
+        'The residency space: a large empty basement room with a beamed ceiling, whitewashed walls and a concrete floor',
+        'The residency space seen from another corner, with two small high windows and a cast-iron radiator',
+        'The residency space: a wide room with a beamed ceiling, small high windows and a radiator on the back wall',
+        'Detail: a cast-iron radiator and a small window flooded with daylight',
+        'Detail: a small high window with the sun breaking through, framed by dark beams',
+      ],
+      questions_pre: 'Please email ',
+      questions_post: ' with any questions.',
+      photo_credit: 'Photos: Elisabeth Blum',
       call_alt: 'Flyer: Open Call Artist Residency, “In Translation”, Semmelweisklinik',
       offer_alt:
         'Flyer listing what the residency offers: studio space in a former water reservoir; wood, metal and textile workshops; technical equipment and second-hand materials; movement room and communal kitchens; a community of 120 artists; artistic exchange and open studios; a final public presentation of one evening to one week. Accommodation and artist fees are not provided.',
@@ -223,10 +231,18 @@ export const ui = {
       title: 'Open Call: Künstler:innen-Residency 2027',
       text: 'In Translation: Artistic Methods ist eine Künstler:innen-Residency von 2 bis 4 Wochen in der Semmelweisklinik in Wien, offen für alle Disziplinen. Bewerbungsschluss: 30. Januar 2027.',
       cta: 'Jetzt bewerben',
-      room_zoom: 'Foto des Ateliers vergrößern',
-      room_close: 'Vergrößertes Foto schließen',
-      room_alt:
-        'Das Residency-Atelier: ein leerer Raum mit Balkendecke, weiß gekalkten Wänden, kleinen hoch liegenden Fenstern, einem gusseisernen Heizkörper und einer alten Plattformwaage',
+      photo_zoom: 'Foto vergrößern',
+      photo_close: 'Vergrößertes Foto schließen',
+      photo_alts: [
+        'Der Residency-Raum: ein großer leerer Kellerraum mit Balkendecke, weiß gekalkten Wänden und Betonboden',
+        'Der Residency-Raum aus einer anderen Ecke, mit zwei kleinen hoch liegenden Fenstern und einem gusseisernen Heizkörper',
+        'Der Residency-Raum: ein weiter Raum mit Balkendecke, kleinen hoch liegenden Fenstern und einem Heizkörper an der Rückwand',
+        'Detail: ein gusseiserner Heizkörper und ein kleines, von Tageslicht durchflutetes Fenster',
+        'Detail: ein kleines hohes Fenster, durch das die Sonne bricht, umrahmt von dunklen Balken',
+      ],
+      questions_pre: 'Bei Fragen schreiben Sie bitte an ',
+      questions_post: '.',
+      photo_credit: 'Fotos: Elisabeth Blum',
       call_alt:
         'Flyer mit englischer Aufschrift: Open Call Artist Residency, „In Translation“, Semmelweisklinik',
       offer_alt:
