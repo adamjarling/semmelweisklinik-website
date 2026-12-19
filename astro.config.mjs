@@ -11,7 +11,9 @@ export default defineConfig({
   // `pnpm build` emits plain HTML into dist/, which CI rsyncs to the host.
   output: 'static',
 
-  integrations: [sitemap()],
+  // /en/intern and /de/intern are for house members only: keep them out of the
+  // sitemap (they are also noindex'd, but not access-controlled).
+  integrations: [sitemap({ filter: (page) => !/\/intern(\/|$)/.test(page) })],
 
   markdown: {
     // Astro 7 moved remark/rehype plugins behind `markdown.processor`; the

@@ -9,12 +9,20 @@ interface Props {
   title?: string;
   description?: string;
   ogImage?: string;
+  // Keep the page out of search results. This is NOT access control: anyone with
+  // the URL can still open the page.
+  noindex?: boolean;
 }
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const { title = t('head.title'), description = t('head.description'), ogImage } = Astro.props;
+const {
+  title = t('head.title'),
+  description = t('head.description'),
+  ogImage,
+  noindex = false,
+} = Astro.props;
 
 const siteBase = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const currentPath = Astro.url.pathname;
@@ -59,6 +67,7 @@ const organizationSchema = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonicalUrl} />
     <link
       rel="icon"

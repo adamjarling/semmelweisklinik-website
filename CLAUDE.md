@@ -104,6 +104,49 @@ emits nothing and the form URL never reaches the HTML.
 
 This file is the model for how to park a disabled feature in this repo.
 
+### Hosting
+
+Shared **Apache** host (response header `server: Apache`; `.htaccess` works).
+Facts that took effort to find out:
+
+- **FTP root = web root.** The panel's root directory is `/`, and the FTP
+  account is locked inside it, so nothing can be placed above the web root.
+- **Absolute server path** of the web root: `/home/.sites/69/site4004550`
+  (from `pwd` over SSH). Apache directives like `AuthUserFile` need this, not
+  the FTP path.
+- **SSH works** with the deploy key (GitHub secret `SSH_PRIVATE_KEY`; host and
+  user are the `SSH_HOST` / `SSH_USERNAME` secrets, host is
+  `ftp.semmelweisklinik.at`). Locally on a machine whose `~/.ssh/config` routes
+  `Host *` through the 1Password agent, bypass it with
+  `-o IdentitiesOnly=yes -o IdentityAgent=none -i <deploy key>`.
+- Apache refuses to serve `.ht*` files (`/.htaccess` and `/.htpasswd-x` return
+  403, a normal missing file 404), so a hand-made `.ht*` file is safe in the web
+  root.
+- The deploy is `rsync --delete`, so anything created by hand on the server is
+  removed unless `deploy.yml` excludes it (`stats/`, `error/`, `error_logs/`,
+  `wordpress-semmelweis/`). Add a `--exclude` for any new server-side file.
+- **This repo is public.** Never commit credentials, FTP/SSH usernames or
+  passwords, and remember that source files under `src/` are readable by anyone
+  even when the rendered page is gated.
+
+### Members-only area
+
+`/en/intern` and `/de/intern` (the spontaneous room-use guide) are for house
+members, but are **not access-controlled**: anyone with the URL can open them.
+They are `noindex`'d (`noindex` prop on `BaseLayout`) and excluded from the
+sitemap in `astro.config.mjs`, so search engines should not list them. Nothing
+on the site links to them.
+
+A shared-password gate (Apache Basic Auth via `.htaccess` in
+`public/{en,de}/intern/`, password file `.htpasswd-intern` in the web root, plus
+a `deploy.yml` exclude so `rsync --delete` keeps it) is designed and tested but
+**parked until Semmelweisklinik approves it**. The Hosting section above has
+the facts it needs.
+
+The page source is public on GitHub, so don't put personal data or secrets
+(org charts, private links) on these pages. The calendar booking link on the
+room-use page is already public that way.
+
 ### Layout and styling
 
 `src/layouts/BaseLayout.astro` wraps every page with `<Header>` / `<Footer>`
